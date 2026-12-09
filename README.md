@@ -30,7 +30,7 @@ Machine learning project comparing three classification algorithms to predict cu
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/customer-churn-predictor.git
+git clone https://github.com/akshaysinghofficial007-ux/customer-churn-predictor.git
 cd customer-churn-predictor
 
 python -m venv venv
@@ -134,7 +134,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ## Author
 
 **Akshay Singh**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@akshaysinghofficial007-ux](https://github.com/akshaysinghofficial007-ux)
 - LinkedIn: [Akshay Umesh Singh](https://linkedin.com/in/Akshay-Umesh-Singh)
 - Email: akshaysinghofficial007@gmail.com
 
